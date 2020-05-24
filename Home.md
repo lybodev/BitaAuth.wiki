@@ -1,1 +1,1 @@
-Bem-vindo a Wiki da BitaAuth
+Bem-vindo a Wiki da BitaAuth, aqui você aprenderá várias coisas do BitaAuth
